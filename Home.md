@@ -2,7 +2,7 @@
 
 Welcome to the wiki of the **Ultimate + Vintage Unlocker**: a one-click, native Windows installer (written in Rust) that unlocks the **Ultimate Edition + Vintage Vice City Pack** in your existing game folder and adds controller support — no extraction, no drivers, no launcher modifications.
 
-> **Current version:** v2.0.8 · [Download the latest release](https://github.com/Qu34tin/VI-Larp-UED-VVC-Unlocker/releases/latest/download/UltimateVintageUnlocker.exe)
+> **Current version:** v2.0.11 · [Download the latest release](https://github.com/Qu34tin/VI-Larp-UED-VVC-Unlocker/releases/latest/download/UltimateVintageUnlocker.exe)
 
 ## Quick start
 

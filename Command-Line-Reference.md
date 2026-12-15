@@ -9,6 +9,7 @@ Every wizard action is also available as a flag. Unless noted otherwise, `<folde
 | `--restore-larp-backup <folder>` | Restore the pristine `larp.exe` from its newest backup (the patched exe is backed up first). |
 | `--patch-minixs-exe <folder>` | Patch the license references in `MiniXS.exe` / `MiniVI.exe` in place. |
 | `--restore-minixs-backup <folder>` | Restore the pristine MiniXS/MiniVI exe from its newest backup. |
+| `--patch-icon <folder-or-exe>` | Replace the runner exe's icon with the embedded GTA VI icon (original backed up as `<exe>.icon-backup` first). Works for every runner (Gimzzy/LarpCity `larp.exe`, Vodka `vodka.exe`, MiniXS/MiniVI). Also available as **Patch exe icon (GTA VI)** in the installer's Recovery card. |
 
 ## Examples
 

@@ -2,11 +2,11 @@
 
 The installer and bundled DLLs are **unsigned**, so Windows SmartScreen will warn you. Use the SHA-256 hashes below to confirm your files match the published ones.
 
-## Published hashes (v2.0.8)
+## Published hashes (v2.0.11)
 
 | File | SHA-256 |
 | --- | --- |
-| `UltimateVintageUnlocker.exe` (v2.0.8 installer) | `5C79E134C24355550F04F282E61B24005D372CEAD670B2485F7233A0692EFBFF` |
+| `UltimateVintageUnlocker.exe` (v2.0.11 installer) | `F02051691306D57BAFD28E3F7626C89A591CE2107A77E527BDDDBBF13AB4ED5E` |
 | Bundled unlocker DLL (`xinput1_4.dll`) | `9DFEAE0B32A3E39377906707148235792CB167432911CAC60360B05D69533ECF` |
 | Controller-proxy DLL (`proxy/xinput1_4.dll`) | `2F080DCC3B116133003AEBB59D2F94A6767907E85B5A4AC41F7AA6C45AA5023A` |
 
